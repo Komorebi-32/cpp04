@@ -19,7 +19,7 @@ Cat::Cat(void) : Animal()
 	this->Animal::_type = "Cat";
 }
 
-Cat::Cat(const Cat& copy)
+Cat::Cat(const Cat& copy) : Animal()
 {
 	std::cout << "Cat copy constructor called" << std::endl;
 	*this = copy;
