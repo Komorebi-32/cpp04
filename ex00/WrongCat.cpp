@@ -19,7 +19,7 @@ WrongCat::WrongCat(void) : WrongAnimal()
 	this->WrongAnimal::_type = "WrongCat";
 }
 
-WrongCat::WrongCat(const WrongCat& copy)
+WrongCat::WrongCat(const WrongCat& copy) : WrongAnimal()
 {
 	std::cout << "WrongCat copy constructor called" << std::endl;
 	*this = copy;
